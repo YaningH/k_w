@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kolosseum Website</title>
+  <meta name="description" content="A subscription marketplace for vintage, streetwear and luxury, built city by city around real community. Launching in NYC and LA.">
+  <meta name="theme-color" content="#82765C">
+  <meta property="og:title" content="Kolosseum: Meet Up, Check it, Then Pay">
+  <meta property="og:description" content="Resale that happens in person, in your city. Now accepting founding sellers in NYC and LA.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/lenis.css">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Intro screen only runs when JavaScript is on -->
+  <script>document.documentElement.classList.add('intro-on')</script>
+</head>
+<body>
+  <div class="intro" id="intro" aria-hidden="true">
+    <canvas class="intro__canvas"></canvas>
+  </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===================== Header ===================== -->
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Main">
+      <ul class="nav__links nav__links--left">
+        <li><a href="#about">About</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+      </ul>
+      <a class="nav__logo" href="#top" aria-label="Kolosseum home">
+        <img src="assets/kolosseum-wordmark-cream.png" alt="Kolosseum" width="1341" height="290">
+      </a>
+      <div class="nav__right">
+        <ul class="nav__links">
+          <li><a href="#apply">For Sellers</a></li>
+        </ul>
+        <a class="btn btn--ink btn--sm nav__apply" href="#apply">Apply</a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <svg class="icon-open" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg>
+          <svg class="icon-close" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#apply">For Sellers</a></li>
+      </ul>
+      <a class="btn btn--ink btn--block" href="#apply">Apply as a founding seller</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== Hero ===================== -->
+    <section class="hero" data-tone="dark" aria-labelledby="hero-title">
+      <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="assets/hero-poster.jpg" aria-hidden="true">
+        <source src="assets/hero-video-mobile.mp4" type="video/mp4" media="(max-width: 959px)">
+        <source src="assets/hero-video.mp4" type="video/mp4">
+      </video>
+      <div class="hero__shade" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <p class="tag">Now accepting founding sellers: 100 spots in NYC &amp; LA.</p>
+        <h1 class="hero__title" id="hero-title">
+          <span class="hero__line">Meet Up, <span class="nowrap">Check it</span></span>
+          <span class="hero__line hero__line--last">Then Pay</span>
+        </h1>
+        <div class="hero__aside">
+          <p>A subscription marketplace for vintage, streetwear and luxury, built city by city around real community.</p>
+          <a class="btn btn--olive" href="#apply">Join Waitlist</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== K.A.I ===================== -->
+    <section class="kai" data-tone="dark" aria-labelledby="kai-title">
+      <div class="container kai__inner">
+        <div class="kai__copy">
+          <p class="kai__tag">Coming Soon</p>
+          <h2 class="h2 kai__title" id="kai-title">Meet K.A.I</h2>
+          <p class="kai__sub">your AI stylist</p>
+          <p class="kai__body">Ask in your own words. K.A.I finds picks that fit your taste and shows them with prices.</p>
+        </div>
+        <div class="kai__stage">
+          <!-- the K.A.I chat screen in a phone -->
+          <div class="kai__phone">
+            <img src="assets/kai-chat-screen.webp" alt="The K.A.I chat in the Kolosseum app, offering to help measure a tee, jacket or jeans for fit" width="600" height="1299" loading="lazy">
+            <span class="kai__island" aria-hidden="true"></span>
+          </div>
+          <!-- K.A.I: frames from the 3D video play on a canvas: flies in, turns, lands beside the phone and waves -->
+          <div class="kai__mascot" role="img" aria-label="K.A.I, the Kolosseum gladiator mascot, waving">
+            <canvas class="kai__canvas" width="616" height="452"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== What we do ===================== -->
+    <section class="what" id="about" aria-labelledby="what-title">
+      <div class="container container--narrow">
+        <p class="eyebrow eyebrow--serif">What we do</p>
+        <h2 class="h2" id="what-title">Made for meeting up.</h2>
+        <p class="lead">See it in person before you pay, at a public spot near you.</p>
+      </div>
+
+      <div class="container">
+        <ul class="flip-grid flip-grid--three" data-autoflip>
+          <li>
+            <button class="flip" type="button" aria-pressed="false">
+              <span class="flip__inner">
+                <span class="flip__face flip__front">
+                  <svg class="feature__icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M19 5 5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg>
+                  <span class="flip__title">No commission. No buyer fee.</span>
+                  <span class="flip__body">Sell to local buyers at your price, and take offers if you want. You keep every dollar.</span>
+                  <span class="flip__hint">Tap to see other platforms</span>
+                </span>
+                <span class="flip__face flip__back">
+                  <span class="flip__label">Other resale platforms</span>
+                  <span class="flip__title">Fees on both sides</span>
+                  <span class="flip__body">Resale stores pay a fraction of what they resell for. Marketplaces take a cut and often add a buyer fee.</span>
+                </span>
+              </span>
+            </button>
+          </li>
+          <li>
+            <button class="flip" type="button" aria-pressed="false">
+              <span class="flip__inner">
+                <span class="flip__face flip__front">
+                  <svg class="feature__icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 20.5 7v10L12 21.5 3.5 17V7z"/><path d="M3.5 7 12 11.5 20.5 7M12 11.5v10M7.8 4.8l8.4 4.5"/></svg>
+                  <span class="flip__title">No shipping</span>
+                  <span class="flip__body">Meet in person and check the item in hand. <span class="feature__tag">Coming soon</span> Authentication for selected items.</span>
+                  <span class="flip__hint">Tap to see other platforms</span>
+                </span>
+                <span class="flip__face flip__back">
+                  <span class="flip__label">Other resale platforms</span>
+                  <span class="flip__title">Ship it and hope</span>
+                  <span class="flip__body">Boxes, labels, lost packages, and pieces that look nothing like the photos.</span>
+                </span>
+              </span>
+            </button>
+          </li>
+          <li>
+            <button class="flip" type="button" aria-pressed="false">
+              <span class="flip__inner">
+                <span class="flip__face flip__front">
+                  <svg class="feature__icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20"/><path d="M17 6.5c-.8-1.5-2.6-2.5-5-2.5-3 0-5 1.4-5 3.7 0 5.3 10 2.8 10 8.6 0 2.3-2.1 3.7-5 3.7-2.5 0-4.4-1-5.2-2.6"/></svg>
+                  <span class="flip__title">Paid at meetup</span>
+                  <span class="flip__body">Buyers pay you directly when you meet. No waiting on a payout.</span>
+                  <span class="flip__hint">Tap to see other platforms</span>
+                </span>
+                <span class="flip__face flip__back">
+                  <span class="flip__label">Other resale platforms</span>
+                  <span class="flip__title">Wait to get paid</span>
+                  <span class="flip__body">Your money sits on hold until the buyer receives it, then takes days to reach you.</span>
+                </span>
+              </span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== How it works ===================== -->
+    <!-- How it works: pinned while you scroll down; each step slides the text sideways, fills the timeline and rotates the phone carousel
+         (the big phone drops to the end of the line on the right, the next one grows into its place). Wired in script.js "How it works". -->
+    <section class="how" id="how" data-tone="dark" aria-labelledby="how-title" style="--steps:5">
+      <div class="how__pin">
+        <!-- skips the step-by-step screens and goes straight to the next section -->
+        <button class="how__skip" type="button" aria-label="Skip to the next section">
+          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M8 2.5v10M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="container how__inner">
+          <!-- left: a wheel. A big circle curves in from the left with the step numbers around its edge; the current number sits
+               upright and large at the rightmost point with its text beside it, and each step turns the wheel one notch. -->
+          <div class="how__copy">
+            <header class="how__head visually-hidden">
+              <p class="how__eyebrow">How it works</p>
+              <h2 class="how__heading" id="how-title">Buy and sell in person, in five steps.</h2>
+            </header>
+            <div class="how__wheel">
+              <span class="how__ring" aria-hidden="true"></span>
+              <button class="how__mark is-active" type="button" data-go="0" style="--i:0" aria-label="Step 1: Find it on the marketplace"><i class="how__dot"></i><span class="how__n">01</span></button>
+              <button class="how__mark" type="button" data-go="1" style="--i:1" aria-label="Step 2: Message the seller and negotiate"><i class="how__dot"></i><span class="how__n">02</span></button>
+              <button class="how__mark" type="button" data-go="2" style="--i:2" aria-label="Step 3: Pick a meetup spot"><i class="how__dot"></i><span class="how__n">03</span></button>
+              <button class="how__mark" type="button" data-go="3" style="--i:3" aria-label="Step 4: Authenticate in person"><i class="how__dot"></i><span class="how__n">04</span></button>
+              <button class="how__mark" type="button" data-go="4" style="--i:4" aria-label="Step 5: Pay the seller directly"><i class="how__dot"></i><span class="how__n">05</span></button>
+            </div>
+            <ol class="how__steps">
+              <li class="how__step is-active" data-step="0">
+                <h3 class="how__title">Find it on the marketplace</h3>
+                <p class="how__desc">Browse listings from people near you.</p>
+                <ul class="how__tags"><li>Near you</li><li>Map view</li><li>Filters</li></ul>
+              </li>
+              <li class="how__step" data-step="1">
+                <h3 class="how__title">Message the seller and negotiate</h3>
+                <p class="how__desc">Ask about fit and condition, then agree on a price.</p>
+                <ul class="how__tags"><li>Offers in the chat</li><li>Meetup requests</li></ul>
+              </li>
+              <li class="how__step" data-step="2">
+                <h3 class="how__title">Pick a meetup spot</h3>
+                <p class="how__desc">Confirm it in the chat. Each spot on the map has a score to help you understand the place.</p>
+                <ul class="how__tags"><li>Scored spots</li><li>Day and night scores</li></ul>
+              </li>
+              <li class="how__step" data-step="3">
+                <h3 class="how__title">Authenticate in person</h3>
+                <p class="how__desc">On selected items. Until then, look it over in your hands.</p>
+                <ul class="how__tags"><li>Tags and stitching</li><li>Fit and condition</li></ul>
+              </li>
+              <li class="how__step" data-step="4">
+                <h3 class="how__title">Pay the seller directly</h3>
+                <p class="how__desc">Pay the seller in person when you meet.</p>
+                <div class="how__cta">
+                  <a class="btn btn--ink" href="#apply">Join the waitlist</a>
+                  <a class="how__link" href="#apply">Apply as a founding seller <span aria-hidden="true">→</span></a>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div class="how__stage" aria-hidden="true">
+            <figure class="how__phone how__phone--framed" data-i="0"><img src="assets/how-1-home.webp" alt="Kolosseum home screen with your curated listings near you" width="410" height="835" loading="lazy"></figure>
+            <figure class="how__phone how__phone--framed" data-i="1"><img src="assets/how-2-chat.webp" alt="A chat with a seller agreeing to meet this weekend" width="410" height="835" loading="lazy"></figure>
+            <figure class="how__phone how__phone--framed" data-i="2"><img src="assets/how-3-map.webp" alt="Meetup locations on the map, each pin showing its score" width="410" height="835" loading="lazy"></figure>
+            <figure class="how__phone how__phone--framed" data-i="3"><img src="assets/how-4-spot.webp" alt="A meetup spot's page: its score, address and scores through the day" width="410" height="835" loading="lazy"></figure>
+            <figure class="how__phone how__phone--framed" data-i="4"><img src="assets/how-5-meet.webp" alt="The chat after the meetup is confirmed: the accepted meetup card for Church Farm Market and a confirmation message" width="410" height="835" loading="lazy"></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Founding sellers ===================== -->
+    <section class="apply" data-tone="dark" id="apply" aria-labelledby="apply-title">
+      <div class="container apply__inner">
+        <div class="apply__copy">
+          <p class="eyebrow">Founding sellers</p>
+          <h2 class="h2" id="apply-title">Already reselling?<br>Bring your inventory.</h2>
+          <p>Founding seller applications are open in Southern California and New York.</p>
+        </div>
+
+        <div class="apply__card">
+          <!-- Set data-endpoint to your form backend (e.g. a Formspree URL or your API) to receive submissions. -->
+          <form class="form" id="apply-form" data-endpoint="" novalidate>
+            <div class="form__row">
+              <label class="field">First name<input name="first_name" type="text" autocomplete="given-name" required></label>
+              <label class="field">Last name<input name="last_name" type="text" autocomplete="family-name" required></label>
+            </div>
+            <label class="field">Email<input name="email" type="email" autocomplete="email" required></label>
+            <div class="form__row">
+              <label class="field">Phone (optional)<input name="phone" type="tel" autocomplete="tel"></label>
+              <label class="field">City
+                <select name="city" required>
+                  <option value="" disabled selected>Choose your city</option>
+                  <option>New York</option>
+                  <option>Southern California</option>
+                  <option>Somewhere else</option>
+                </select>
+              </label>
+            </div>
+            <fieldset class="chips">
+              <legend>What do you resell?</legend>
+              <label class="chip"><input type="checkbox" name="categories" value="Sneakers"><span>Sneakers</span></label>
+              <label class="chip"><input type="checkbox" name="categories" value="Streetwear"><span>Streetwear</span></label>
+              <label class="chip"><input type="checkbox" name="categories" value="Designer"><span>Designer</span></label>
+              <label class="chip"><input type="checkbox" name="categories" value="Vintage"><span>Vintage</span></label>
+              <label class="chip"><input type="checkbox" name="categories" value="Other"><span>Other</span></label>
+            </fieldset>
+            <p class="form__error" role="alert" hidden></p>
+            <button class="btn btn--olive btn--block btn--serif" type="submit">Apply as a founding seller</button>
+            <p class="form__note">We use these details to review your application and contact you about it. We don’t sell or share your information. <a href="#">Privacy policy</a></p>
+          </form>
+          <div class="form__done" hidden tabindex="-1">
+            <p class="form__done-title">You’re on the list.</p>
+            <p>We’ll reach out before your city opens.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="footer" data-tone="dark">
+    <div class="container">
+      <div class="footer__cols">
+        <nav aria-label="Info">
+          <h2>Info</h2>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#how">How it works</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#">Meetup spots</a></li>
+            <li><a href="#">Download the app</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Sellers">
+          <h2>Sellers</h2>
+          <ul>
+            <li><a href="#apply">Founding sellers</a></li>
+            <li><a href="#">Seller guide</a></li>
+            <li><a href="#">Seller FAQ</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Legal">
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Cookie policy</a></li>
+            <li><a href="#">Prohibited items</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <!-- wordmark starts grainy and dissolves into the original when you reach the end of the page (canvas in script.js) -->
+        <span class="glitch" data-glitch>
+          <img class="footer__wordmark" src="assets/kolosseum-wordmark-cream.png" alt="Kolosseum" width="1341" height="290" loading="lazy">
+          <canvas class="glitch__canvas" aria-hidden="true"></canvas>
+        </span>
+        <p class="footer__copy">© Kolosseum 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="vendor/lenis.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
